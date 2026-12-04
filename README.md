@@ -19,26 +19,24 @@
 
 🌱 Currently exploring **Advanced Full Stack Development**
 ## 📖 My Journey
+<table align="center" border="0" width="80%" style="border-collapse: separate; border-spacing: 10px;">
+  <tr>
+    <!-- Left Side: Cozy Coding Image (Cropped Square) -->
+     <td align="center" valign="middle" width="50%" style="border: 1px solid #30363d; border-radius: 12px; background: #0d1117;">
+      <img src="https://github.com/user-attachments/assets/58cccca3-f3ec-47e7-9369-07531f3f259c" alt="My Coding Journey Scene" width="100%" style="display: block;" />
+    </td> 
+    <!-- Right Side: Developer Milestones Card -->
+     <td align="center" valign="middle" width="50%" style="border: 1px solid #30363d; border-radius: 12px; background: #0d1117;">
+      <img src="https://github.com/user-attachments/assets/666ec639-d66d-4e65-8cf7-9a6dd94fc564" alt="Empower Create Innovate Repeat" width="100%" style="display: block;" />
+    </td>
+  </tr>
+</table>
+<br>
 
-Started with curiosity,  
-Faced confusion, bugs, and errors.
 
-But never stopped learning 🚀  
-
-Now building real-world projects  
-And growing every single day 💫
-
-
-<img src="https://user-images.githubusercontent.com/74038190/212284103-0c8bfa28-97c0-4d4f-b6f4-9bcb5fce3c8a.gif">
-
-<p align="center"> <img src="https://media.giphy.com/media/hrSFdM4rg8VFpXyz2m/giphy.gif" width="100%"> </p>
-
-## Currently working on MERN-Stack based projects. Something exciting is coming soon!
 
 
 ## 🌐 Connect With Me ☺︎
-
-
 <p align="center">
 
 <a href="https://www.linkedin.com/in/astha-sah-88494a321/">
@@ -57,7 +55,7 @@ And growing every single day 💫
 
 <img src="https://user-images.githubusercontent.com/74038190/212284124-8e15cc9b-9e52-4b43-9b16-2a60f7ce2494.gif">
 
-
+## Currently working on MERN-Stack based projects. Something exciting is coming soon!
 ## 🧠 Developer Badges
 
 <p align="center">
