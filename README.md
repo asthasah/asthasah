@@ -8,6 +8,7 @@
 </p>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284068-6d2cbd75-fdc3-44b5-90d1-d65d2e4a7f7f.gif">
+<br>
 
 <h1 align="center">👩‍💻 About Me</h1>
 <div style="width: 100%; display: flex; align-items: flex-start; gap: 3%; padding-top: 15px; font-size: 6.7em; line-height: 1.8;">
@@ -61,7 +62,7 @@
   <table width="51%" cellspacing="0" cellpadding="20" bgcolor="#30363d">
     <tr>
       <td align="center" bgcolor="#30363d" style="border: 1px solid #30363d; border-radius: 8px;">
-        <font color="#FFFFFF" size="4">
+        <font color="#FFFFFF" size="8">
           ✨ <b>Open for Web Development & Full-Stack Opportunities!</b>
         </font>
         <br/><br/>
@@ -95,7 +96,7 @@
 <img src="https://media.giphy.com/media/xT9IgzoKnwFNmISR8I/giphy.gif" width="100%">
 </p>
 Currently working on MERN-Stack based projects. Something exciting is coming soon!
-<br><br>
+<br><br><br>
 
 
 <h1 align="center">🛠 Tech Stack</h1>
