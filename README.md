@@ -91,10 +91,6 @@
 </p>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284110-1c7d2b88-93bb-4eaa-9f89-63f1d6d6bff1.gif">
-
-<p align="center">
-<img src="https://media.giphy.com/media/xT9IgzoKnwFNmISR8I/giphy.gif" width="100%">
-</p>
 Currently working on MERN-Stack based projects. Something exciting is coming soon!
 <br><br><br>
 
