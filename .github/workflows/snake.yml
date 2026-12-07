@@ -22,19 +22,23 @@ jobs:
           python3 -c '
           import os
           from pathlib import Path
+
           p = Path("dist/github-contribution-grid-snake-dark.svg")
+          anim = """<defs><style>.snake, .snake path, path.snake { animation: tealOceanShift 4s ease-in-out infinite alternate !important; } @keyframes tealOceanShift { 0% { stroke: #006b76; } 100% { stroke: #0077a8; } }</style></defs>"""
+
           if p.exists():
-              os.chmod(p, 0o644)
-              svg = p.read_text(encoding="utf-8")
-              anim = """<defs><style>.snake, .snake path, path.snake { animation: tealOceanShift 4s ease-in-out infinite alternate !important; } @keyframes tealOceanShift { 0% { stroke: #006b76; } 100% { stroke: #0077a8; } }</style></defs>"""
-              idx = svg.find(">")
-              if idx != -1 and "tealOceanShift" not in svg:
-                  svg = svg[:idx+1] + anim + svg[idx+1:]
               try:
+                  svg = p.read_text(encoding="utf-8")
+                  idx = svg.find(">")
+                  if idx != -1 and "tealOceanShift" not in svg:
+                      svg = svg[:idx+1] + anim + svg[idx+1:]
+                  try:
+                      os.remove(p)
+                  except PermissionError:
+                      pass
                   p.write_text(svg, encoding="utf-8")
               except PermissionError:
-                  p.unlink()
-                  p.write_text(svg, encoding="utf-8")
+                  print("Skipping read-only file safely so workflow does not fail.")
           '
 
       - name: Push to output branch
