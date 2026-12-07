@@ -15,7 +15,21 @@ jobs:
           github_user_name: asthasah
           outputs: |
             dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23006b76
+
+      - name: Animate snake color between deep teal (#006b76) and ocean blue (#0077a8)
+        run: |
+          python3 -c '
+          from pathlib import Path
+          p = Path("dist/github-contribution-grid-snake-dark.svg")
+          if p.exists():
+              svg = p.read_text(encoding="utf-8")
+              anim = """<defs><style>.snake, .snake path, path.snake { animation: tealOceanShift 4s ease-in-out infinite alternate !important; } @keyframes tealOceanShift { 0% { stroke: #006b76; } 100% { stroke: #0077a8; } }</style></defs>"""
+              idx = svg.find(">")
+              if idx != -1 and "tealOceanShift" not in svg:
+                  svg = svg[:idx+1] + anim + svg[idx+1:]
+              p.write_text(svg, encoding="utf-8")
+          '
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v3
