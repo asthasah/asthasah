@@ -9,16 +9,35 @@
 
 <img src="https://user-images.githubusercontent.com/74038190/212284068-6d2cbd75-fdc3-44b5-90d1-d65d2e4a7f7f.gif">
 
-## 👩‍💻 About Me
+<h1 align="center">👩‍💻 About Me</h1>
+<div style="width: 100%; display: flex; align-items: flex-start; gap: 3%; padding-top: 15px; font-size: 6.7em; line-height: 1.8;">
+  
+  <!-- Left Side Text -->
+  <div style="flex: 0 0 calc(60% - 5.5%); box-sizing: border-box;">
+    🚀 Passionate <b>Full Stack Developer turning complex logic into seamless code</b>  
+    <br>
+    💡 Interested in <b>AI + Web Technologies</b> 
+    <br>
+    🧠 Strong foundation in <b>Java, OOPS, and Data Structures</b>
+    <br>
+    ☕ Powered by Java, React, and continuous curiosity</b>  
+    <br>
+    🌱 Currently exploring <b>Advanced Full Stack Development</b>
+  </div>
+   <br>
+  
+  <!-- Right Side Image -->
+  <div style="flex: 0 0 calc(40% - 1.5%); text-align: right; box-sizing: border-box;">
+    <img src="https://github.com/user-attachments/assets/53c802fa-b596-42d1-9c4e-a7cc8f00e2e5" alt="Cute Developer Girl" width="100%" style="border-radius: 15px; display: block; max-width: 380px;" />
+  </div>
 
-🚀 Passionate **Full Stack Developer**  
+</div>
+<br><br>
 
-💡 Interested in **AI + Web Technologies** 
 
-⚡ Love creating **modern and futuristic interfaces**  
 
-🌱 Currently exploring **Advanced Full Stack Development**
-## 📖 My Journey
+
+<h1 align="center">📖 My Journey</h1>
 <table align="center" border="0" width="80%" style="border-collapse: separate; border-spacing: 10px;">
   <tr>
     <!-- Left Side: Cozy Coding Image (Cropped Square) -->
