@@ -168,3 +168,6 @@ Currently working on MERN-Stack based projects. Something exciting is coming soo
 <p align="center">
 💡 Can you beat my high score? 
 </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=asthasah&label=Profile%20Views&color=008080&style=for-the-badge" alt="Profile Views" />
+</p>
