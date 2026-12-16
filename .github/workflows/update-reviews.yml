@@ -1,0 +1,63 @@
+name: Update Profile Reviews
+
+on:
+  issues:
+    types: [opened, edited, reopened, deleted]
+
+permissions:
+  contents: write
+  issues: read
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update README reviews from Issues
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const { data: issues } = await github.rest.issues.listForRepo({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: 'open',
+              per_page: 20
+            });
+
+            const reviews = issues
+              .filter(issue => !issue.pull_request && issue.title.includes('Profile Rating:'))
+              .slice(0, 5)
+              .map(issue => {
+                const match = issue.title.match(/([1-5])\/5/);
+                const rating = match ? Number(match[1]) : 5;
+                const stars = '⭐'.repeat(rating);
+
+                const remarkMatch = (issue.body || '').match(/\*\*Remark:\*\*\s*([\s\S]*)/i);
+                let remark = (remarkMatch ? remarkMatch[1] : issue.body || '').trim();
+
+                // Remove placeholder text if visitor didn't replace it
+                remark = remark.replace(/^Write your feedback here\.\.\.$/i, '').trim();
+                remark = remark.replace(/\s+/g, ' ');
+
+                const cleanRemark = remark || 'Great profile!';
+                return `> ${stars}  \n> **${issue.user.login}** rated ${rating}/5 — *"${cleanRemark}"*`;
+              });
+
+            const readmePath = 'README.md';
+            let readme = fs.readFileSync(readmePath, 'utf8');
+            const startTag = '<!-- REVIEWS_START -->';
+            const endTag = '<!-- REVIEWS_END -->';
+
+            if (!readme.includes(startTag) || !readme.includes(endTag)) {
+              core.setFailed('Could not find REVIEWS_START or REVIEWS_END tags in README.md');
+              return;
+            }
+
+            if (reviews.length === 0) return;
+
+            const updatedBlock = `${startTag}\n${reviews.join('\n>\n')}\n${endTag}`;
+            readme = readme.replace(new RegExp(`${startTag}[\\s\\S]*?${endTag}`), updatedBlock);
+            fs.writeFileSync(readmePath, readme);
