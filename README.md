@@ -167,10 +167,10 @@
 
 <!-- REVIEWS_START -->
 > ⭐⭐⭐⭐  
-> **dev_alex** rated 4/5 — *"Super clean layout, love the React projects mentioned!"*
+> **dev_alex** rated 4/5 — *"Super clean layout, love the projects mentioned!"*
 >
 > ⭐⭐⭐⭐⭐  
-> **coding_enthusiast** rated 5/5 — *"The fun game on your profile is awesome! Clean portfolio!"*
+> **coding_enthusiast** rated 5/5 — *"The fun game on your profile is awesome!"*
 <!-- REVIEWS_END -->
 
 <sub>Ratings submitted via GitHub Issues on <a href="https://github.com/asthasah/asthasah">asthasah/asthasah</a> repository</sub>
