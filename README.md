@@ -172,9 +172,6 @@
 > ⭐⭐⭐⭐⭐  
 > **coding_enthusiast** rated 5/5 — *"The fun game on your profile is awesome!"*
 <!-- REVIEWS_END -->
-
-<sub>Ratings submitted via GitHub Issues on <a href="https://github.com/asthasah/asthasah">asthasah/asthasah</a> repository</sub>
-
 </td>
 </tr>
 </table>
