@@ -149,6 +149,35 @@
 <p align="center">
 💡 Can you beat my high score? 
 </p>
+<table>
+<tr>
+<td>
+
+### ⭐ Rate My Profile & Community Feedback
+
+<a href="https://github.com/asthasah/asthasah/issues/new?labels=rating&title=%E2%AD%90%20Profile%20Rating:%201/5&body=**Rating:**%20%E2%98%85%E2%98%86%E2%98%86%E2%98%86%E2%98%86%0A%0A**Remark:**%20"><img src="https://api.iconify.design/lucide/star.svg?color=%23FFD700" width="36" height="36" alt="1 Star"/></a>
+<a href="https://github.com/asthasah/asthasah/issues/new?labels=rating&title=%E2%AD%90%E2%AD%90%20Profile%20Rating:%202/5&body=**Rating:**%20%E2%98%85%E2%98%85%E2%98%86%E2%98%86%E2%98%86%0A%0A**Remark:**%20"><img src="https://api.iconify.design/lucide/star.svg?color=%23FFD700" width="36" height="36" alt="2 Stars"/></a>
+<a href="https://github.com/asthasah/asthasah/issues/new?labels=rating&title=%E2%AD%90%E2%AD%90%E2%AD%90%20Profile%20Rating:%203/5&body=**Rating:**%20%E2%98%85%E2%98%85%E2%98%85%E2%98%86%E2%98%86%0A%0A**Remark:**%20"><img src="https://api.iconify.design/lucide/star.svg?color=%23FFD700" width="36" height="36" alt="3 Stars"/></a>
+<a href="https://github.com/asthasah/asthasah/issues/new?labels=rating&title=%E2%AD%90%E2%AD%90%E2%AD%90%E2%AD%90%20Profile%20Rating:%204/5&body=**Rating:**%20%E2%98%85%E2%98%85%E2%98%85%E2%98%85%E2%98%86%0A%0A**Remark:**%20"><img src="https://api.iconify.design/lucide/star.svg?color=%23FFD700" width="36" height="36" alt="4 Stars"/></a>
+<a href="https://github.com/asthasah/asthasah/issues/new?labels=rating&title=%E2%AD%90%E2%AD%90%E2%AD%90%E2%AD%90%E2%AD%90%20Profile%20Rating:%205/5&body=**Rating:**%20%E2%98%85%E2%98%85%E2%98%85%E2%98%85%E2%98%85%0A%0A**Remark:**%20"><img src="https://api.iconify.design/lucide/star.svg?color=%23FFD700" width="36" height="36" alt="5 Stars"/></a>
+&nbsp;
+<a href="https://github.com/asthasah/asthasah"><img src="https://img.shields.io/badge/%E2%98%86_STAR_PROFILE_REPO-21262d?style=for-the-badge&color=30363d&labelColor=21262d" height="36" alt="Star Profile Repo"/></a>
+
+#### Recent Reviews & Remarks
+
+<!-- REVIEWS_START -->
+> ⭐⭐⭐⭐  
+> **dev_alex** rated 4/5 — *"Super clean layout, love the React projects mentioned!"*
+>
+> ⭐⭐⭐⭐⭐  
+> **coding_enthusiast** rated 5/5 — *"The fun game on your profile is awesome! Clean portfolio!"*
+<!-- REVIEWS_END -->
+
+<sub>Ratings submitted via GitHub Issues on <a href="https://github.com/asthasah/asthasah">asthasah/asthasah</a> repository</sub>
+
+</td>
+</tr>
+</table>
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=asthasah&label=Profile%20Views&color=008080&style=for-the-badge" alt="Profile Views" />
 </p>
