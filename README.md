@@ -85,7 +85,7 @@
     <td align="center" width="500" bgcolor="#0d1117" style="padding: 15px; border-radius: 12px;">
       <p><b>⚡ Languages</b></p>
       <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=java,python,cpp&theme=dark" height="60" alt="Languages" />
+        <img src="https://skillicons.dev/icons?i=java,javascript,python&theme=dark" height="60" alt="Languages" />
       </a>
     </td>
   </tr>
